@@ -10,7 +10,7 @@ header:
   overlay_image: assets/images/oasis2_bannerv3.png
 ---
 
-This is the current (as of 11/4/26) planned roadmap for OASIS II. Anything here is subject to change at any point. The best way to support this project is by spreading the word, buying my previous games and spreading the word about those too! Every wishlist and every purchase helps me immensely.
+This is the current (as of 11/27/26) planned roadmap for OASIS II. Anything here is subject to change at any point. The best way to support this project is by spreading the word, buying my previous games and spreading the word about those too! Every wishlist and every purchase helps me immensely.
 
 Updates to this roadmap can be found in the git history [here](https://github.com/sky675/sky675.github.io/commits/main/oasis2_roadmap.md).
 
@@ -25,7 +25,8 @@ Updates to this roadmap can be found in the git history [here](https://github.co
 	- Exports are physical items in your inventory, which can then be given to Maki to either be sold at an auction or used for a one-try mission with special effects (corp area loot but without the corp's security, etc)
 - Hacking expansion (new interface + set of programs)
 - Office map type expansion (local office-type entrance variants + new rooms)
-- New weapons (aiming for at least 3 weapons per milestone, currently considering: type 89, p22x(?), saiga/sk-12)
+- SK-12 shotgun **(done)**
+- New weapons (currently considering: type 89, p22x(?))
 - More advanced hitbox script (intended for the head, but may be added to other parts in the future) **(done)**
 	- Splits up a hitbox into more specific locations based on where the bullet actually hits the hitbox, will be used for helmets, armored face masks, etc
 - Bullet penetration system (maybe, this may get moved later)
