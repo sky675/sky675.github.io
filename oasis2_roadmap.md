@@ -10,7 +10,7 @@ header:
   overlay_image: assets/images/oasis2_bannerv3.png
 ---
 
-This is the current (as of 11/27/26) planned roadmap for OASIS II. Anything here is subject to change at any point. The best way to support this project is by spreading the word, buying my previous games and spreading the word about those too! Every wishlist and every purchase helps me immensely.
+This is the current (as of 11/30/26) planned roadmap for OASIS II. Anything here is subject to change at any point. The best way to support this project is by spreading the word, buying my previous games and spreading the word about those too! Every wishlist and every purchase helps me immensely.
 
 Updates to this roadmap can be found in the git history [here](https://github.com/sky675/sky675.github.io/commits/main/oasis2_roadmap.md).
 
@@ -30,7 +30,7 @@ Updates to this roadmap can be found in the git history [here](https://github.co
 - More advanced hitbox script (intended for the head, but may be added to other parts in the future) **(done)**
 	- Splits up a hitbox into more specific locations based on where the bullet actually hits the hitbox, will be used for helmets, armored face masks, etc
 - Bullet penetration system (maybe, this may get moved later)
-- New gear (depends on what I can get my hands on, but aiming for at least a helmet, an unarmored vest, and a new backpack)
+- New gear (at least: 2 helmets, 2 new vests, 2 new backpacks - unsure of exact things rn)
 - Hair under helmets/hats
 - New containers (ammo, weapons/atts/mags, general item containers)
 - Voiceline system (planning to start with just some generic grunt noises)
