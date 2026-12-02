@@ -72,7 +72,7 @@ These are some issues I believe were likely in the playtest, but didn't find or 
 - Fixed handling of nonexistent regions, if you reach a level that would unlock a future region that region will now be automatically available when it is added (if you reached Kansai level 4 during the playtest, you'll likely need to restart in order to unlock the 4th region when that gets added next year, sorry!)
 - Fixed clients not getting the Steam ID for other clients
 - Fixed AK weapons not having any transitions between animations when a foregrip is attached
-- Fixed item preview when moving to/from item slots
+- Fixed item preview when moving to/from item slots (should line up more with where the item will actually go when you start dragging from the edges of the slot now)
 - Default fullscreen state is now on
 
 As always, please join the [Discord](https://discord.gg/ub2DQSS2xE) and let me know what you think and if you find any issues. Thank you for your support!
