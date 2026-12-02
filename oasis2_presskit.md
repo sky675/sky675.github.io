@@ -65,13 +65,9 @@ As you climb in the underworld, you'll grow stronger with your own unique build 
 
 ## Media
 
-Demo trailer coming soon!
-{% comment %}
-placeholder video lol
-{% include video id="-PVofD2A9t8" provider="youtube" %} 
-{% endcomment %}
+{% include video id="Wl-9T-Ylqdc" provider="youtube" %} 
 
-[Download Media (~30mb)](https://drive.google.com/drive/folders/1pxKZjD7kW0ShOXmOhK5oAtGRukeLNuyn?usp=sharing){: .btn .btn--primary .btn--large}
+[Download Media (~30mb for images, ~500mb for trailers)](https://drive.google.com/drive/folders/1pxKZjD7kW0ShOXmOhK5oAtGRukeLNuyn?usp=sharing){: .btn .btn--primary .btn--large}
 {: .text-center}
 
 <h3>Screenshots</h3>

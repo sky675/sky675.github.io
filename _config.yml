@@ -79,6 +79,7 @@ collections:
     output: true
     permalink: /:collection/:path/
     order:
+      - oasis-2-demo.md
       - dyskairos-release.md
       - dyskairos-demo-v3.md
       - oasis-tokyo-14.md
