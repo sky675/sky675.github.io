@@ -5,7 +5,7 @@ tags: [changelog]
 excerpt: demo changelog
 ---
 
-Hi! Those who played and submitted feedback for the playtest, thank you again! The demo is now available. I've made some significant additions and changes. This includes a post-mission summary, the implementation of button sounds across the game, an indicator when alert level rises to a dangerous level, and much more!
+Hi! Those who played and submitted feedback for the playtest, thank you again! The demo is now available on the game's store page. I've made some significant additions and changes across the game. This includes a post-mission summary, the implementation of button sounds across the game, an indicator when alert level rises to a dangerous level, and much more!
 
 Also, adding this due to February's Next Fest being canceled - game is not being delayed, Early Access release still in April.
 
