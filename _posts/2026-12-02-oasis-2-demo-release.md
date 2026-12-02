@@ -66,7 +66,7 @@ These are some issues I believe were likely in the playtest, but didn't find or 
 - Fixed being unable to remove cyberware from a slot if the current shop doesn't have any cyberware in that slot
 - Sawnoff version of the double barrel's nearwall raycast was reversed
 - Fixed the template faction currently being used as the low-level alert faction's squad leaders not being setup correctly
-- Fixed item move audio not playing when transfered via lctrl+double click
+- Fixed item move audio not playing when transferred via lctrl+double click
 - Fixed helmet sometimes not getting removed on death
 - Fixed FOV getting reset after modifying slider
 - Fixed handling of nonexistent regions, if you reach a level that would unlock a future region that region will now be automatically available when it is added (if you reached Kansai level 4 during the playtest, you'll likely need to restart in order to unlock the 4th region when that gets added next year, sorry!)
