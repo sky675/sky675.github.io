@@ -27,7 +27,7 @@ Here's a changelog on what's different from the playtest:
 - Various feedback improvements across the game's UI (sounds for buttons that had none, little animations for some things, etc)
 - Meta-related effects mostly earned via quest rewards (time spent reductions, etc) are now shown through a new button in the Stats tab
 - When dying, a message now shows with how many days passed (2-4 days pass when failing a mission via dying)
-- Quests with an expire date now won't expire if it is complete-able when it should (the only quest that has this right now is the new Hara quest)
+- Quests with an expire date now won't expire if it is completable when its time is up (the only quest that has this right now is the new Hara quest)
 - Available quests now appear in the inventory quest tab
 - Added buttons to sort the quest tab list (by trader, quest name, status)
 - Gave shop missions static seeds (the buildings won't change colors in-between visits now)
