@@ -19,12 +19,12 @@
 # in the templates via {{ site.myvariable }}.
 
 title: skyNet
-email: skaaiedev@gmail.com
+email: sky@skaaie.dev
 name: &name sky
 description: >- # this means to ignore newlines until "baseurl:"
   My site that I'm probably just gonna use for changelogs.
 baseurl: "" # the subpath of your site, e.g. /blog
-url: "https://sky675.github.io" # the base hostname & protocol for your site, e.g. http://example.com
+url: "https://www.skaaie.dev" # the base hostname & protocol for your site, e.g. http://example.com
 twitter_username: skaaie
 github_username:  sky675
 
