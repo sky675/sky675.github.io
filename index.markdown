@@ -17,7 +17,7 @@ header:
   no-bottom: false
 #  overlay_image: assets/images/library_hero.png
   actions:
-   - url: mailto:skaaiedev@gmail.com
+   - url: mailto:sky@skaaie.dev
      label: "Contact Email"
 ---
 
