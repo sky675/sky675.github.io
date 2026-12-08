@@ -20,8 +20,8 @@ Updates to this roadmap can be found in the git history [here](https://github.co
 	- Currently only planning for the basic weather states that were in Tokyo (clear, cloudy (what it always is as of rn), overcast, light rain, heavy rain), but in the future want to add other weather (primarily snow-related stuff).
 - Stocks system
 	- Simple stock trading sim, will be an additional, riskier, way of getting v-mon. Will also be manipulatable via the hacking system, corp area missions, and certain quests
-- Exports system **(partially started)**
-	- Reimplementing exports from Tokyo, though a bit differently. Obtainable from hacking, semi-related to stocks (a stock may go up or down if you list an export about a corp for sale, etc). This time they'll be sold in in-game time instead of IRL time.
+- Exports system **(done)**
+	- Reimplementing exports from Tokyo, though a bit differently. Obtainable from hacking, semi-related to stocks (a stock may go up or down if you list an export about a corp for sale, etc). This time they'll be sold in in-game time instead of IRL time, and you can pick how long the auction will last (if you list it for too short of a time, you won't get the full payout)
 	- Exports are physical items in your inventory, which can then be given to Maki to either be sold at an auction or used for a one-try mission with special effects (corp area loot but without the corp's security, etc)
 - Hacking expansion (new interface + set of programs)
 - Office map type expansion (local office-type entrance variants + new rooms)
