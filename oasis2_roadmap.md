@@ -18,7 +18,7 @@ Updates to this roadmap can be found in the git history [here](https://github.co
 - Weather system/visuals (rain, etc)
 	- How weather worked in Tokyo is that it would pick the weather state for each scene that could have it, and that would persist while the game was open. Now it'll work more like normal weather, as time progresses it'll get better/worse, and changing regions will randomize it (not planning to have like a forecast or anything like that, this is *mostly* visual)
 	- Currently only planning for the basic weather states that were in Tokyo (clear, cloudy (what it always is as of rn), overcast, light rain, heavy rain), but in the future want to add other weather (primarily snow-related stuff).
-- Stocks system
+- Stocks system **(done)**
 	- Simple stock trading sim, will be an additional, riskier, way of getting v-mon. Will also be manipulatable via the hacking system, corp area missions, and certain quests
 - Exports system **(done)**
 	- Reimplementing exports from Tokyo, though a bit differently. Obtainable from hacking, semi-related to stocks (a stock may go up or down if you list an export about a corp for sale, etc). This time they'll be sold in in-game time instead of IRL time, and you can pick how long the auction will last (if you list it for too short of a time, you won't get the full payout)
