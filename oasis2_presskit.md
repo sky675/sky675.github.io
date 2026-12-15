@@ -67,7 +67,7 @@ As you climb in the underworld, you'll grow stronger with your own unique build 
 
 {% include video id="Wl-9T-Ylqdc" provider="youtube" %} 
 
-[Download Media (~30mb for images, ~500mb for trailers)](https://drive.google.com/drive/folders/1pxKZjD7kW0ShOXmOhK5oAtGRukeLNuyn?usp=sharing){: .btn .btn--primary .btn--large}
+[Media Archive (~30mb for just images, ~272mb zip with trailer)](https://drive.google.com/drive/folders/1pxKZjD7kW0ShOXmOhK5oAtGRukeLNuyn?usp=sharing){: .btn .btn--primary .btn--large}
 {: .text-center}
 
 <h3>Screenshots</h3>

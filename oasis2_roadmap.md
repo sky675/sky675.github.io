@@ -3,6 +3,7 @@ layout: single
 title: OASIS II Roadmap
 toc: true
 toc_label: Roadmap
+toc_sticky: true
 full-width-toc: true
 nopage: true
 noindex: true
@@ -10,7 +11,7 @@ header:
   overlay_image: assets/images/oasis2_bannerv3.png
 ---
 
-This is the current (as of 12/08/26) planned roadmap for OASIS II. Anything here is subject to change at any point. The best way to support this project is by spreading the word, buying my previous games and spreading the word about those too! Every wishlist and every purchase helps me immensely.
+This is the current (as of 12/14/26) planned roadmap for OASIS II. Anything here is subject to change at any point. The best way to support this project is by spreading the word, buying my previous games and spreading the word about those too! Every wishlist and every purchase helps me immensely.
 
 Updates to this roadmap can be found in the git history [here](https://github.com/sky675/sky675.github.io/commits/main/oasis2_roadmap.md).
 
@@ -29,8 +30,7 @@ Updates to this roadmap can be found in the git history [here](https://github.co
 - New weapons (currently considering: type 89, p22x(?))
 - More advanced hitbox script (intended for the head, but may be added to other parts in the future) **(done)**
 	- Splits up a hitbox into more specific locations based on where the bullet actually hits the hitbox, will be used for helmets, armored face masks, etc
-- Bullet penetration system (maybe, this may get moved later)
-- New gear (at least: 2 helmets, 2 new vests, 2 new backpacks - unsure of exact things rn)
+- New gear (at least: 2 helmets, 2 new vests, 2 new backpacks - unsure of exact numbers rn)
 - Hair under helmets/hats
 - New containers (ammo, weapons/atts/mags, general item containers)
 - Voiceline system (planning to start with just some generic grunt noises)
@@ -43,6 +43,8 @@ Updates to this roadmap can be found in the git history [here](https://github.co
 - Preset missions client have will get sent to the host, even if they've already done them **(done, being considered for backport into demo)**
 - Quick reload mechanic (tbd)
 - Kansai region mechanic (friendly squad has a chance of spawning in missions, identifiable in some way, likely armbands but tbd)
+	- Harland will have quests to expand this mechanic to other regions
+	- Fukuoka and Chugoku have no region mechanics planned, I wanna keep them relatively simple as tutorial/"plain" areas, but future regions will also have their own unique mechanics
 - ???
 
 ## 0.6 - ??? 2027
@@ -111,6 +113,7 @@ These are broad ideas I have, these may or may not be implemented at any time du
 - Container weapons could potentially also be added (as in the weapons they were based on, not the container weapons themselves)
 - More AR/AK parts (AR stocks for AKs, new parts in general, color variants maybe, etc)
 - Tokyo map types planned for re-implementation: subway, construction site, skyscraper
+- Bullet penetration system (may happen eventually)
 
 ## Previous Milestones
 
