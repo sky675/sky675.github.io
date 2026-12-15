@@ -51,7 +51,7 @@ gallery_logo1:
 
 ---
 
-As part of an up-and-coming outfit of mercenaries, break your way into a shady underworld ruled by mega-corporations. Make yourself known through contracts from corporations, criminal organizations, and anyone else who's willing to pay.
+As part of an up-and-coming outfit of mercenaries, break your way into a shady underworld ruled by mega-corporations. Make yourself known through contracts from corporations, criminal organizations, and anyone else who's willing to pay. Uncover international conspiracies and closely guarded corporate secrets along the way.
 
 ## Description
 
